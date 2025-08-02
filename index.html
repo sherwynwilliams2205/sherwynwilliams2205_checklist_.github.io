@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institutional Trade Thesis Checklist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9fafb;
+        }
+        .checklist-container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2.5rem;
+            background-color: #ffffff;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.07), 0 4px 6px -4px rgb(0 0 0 / 0.07);
+            border: 1px solid #e5e7eb;
+        }
+        .document-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .logo-mark {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #374151; /* gray-700 */
+            line-height: 1;
+        }
+        .company-name {
+            text-align: right;
+        }
+        .company-name h1 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: #1f2937; /* gray-800 */
+        }
+        .company-name p {
+            font-size: 1rem;
+            color: #6b7280; /* gray-500 */
+            margin-top: 0.25rem;
+        }
+        .date-line {
+            text-align: right;
+            color: #4b5563;
+            font-weight: 500;
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .phase-header {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .check-item {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            transition: background-color 0.2s ease-in-out;
+            margin-bottom: 0.75rem;
+        }
+        .check-item:hover {
+            background-color: #f3f4f6;
+        }
+        .check-item input[type="checkbox"] {
+            width: 1.25rem;
+            height: 1.25rem;
+            margin-right: 1rem;
+            cursor: pointer;
+            accent-color: #059669; /* emerald-600 */
+        }
+        .check-item label {
+            flex-grow: 1;
+            color: #374151;
+            cursor: pointer;
+        }
+        .check-item label strong {
+            font-weight: 600;
+            color: #1f2937;
+        }
+        .check-item.checked {
+            background-color: #d1fae5; /* emerald-100 */
+        }
+        .check-item.checked label {
+            text-decoration: line-through;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+    <div class="checklist-container">
+        <div class="document-header">
+            <div class="logo-mark">W&Co.</div>
+            <div class="company-name">
+                <h1>Williams Capital</h1>
+                <p>Trade Thesis Checklist</p>
+            </div>
+        </div>
+        <div class="date-line">
+            Date: _________________________
+        </div>
+
+        <!-- Phase 1: Pre-Analysis -->
+        <div>
+            <h2 class="phase-header">Phase 1: Pre-Analysis (The Big Picture)</h2>
+            <div class="check-item">
+                <input type="checkbox" id="check1-1">
+                <label for="check1-1"><strong>FII/DII Net Flow:</strong> Checked last 2 days' data. Is the 'Big Money' aligned with my potential bias?</label>
+            </div>
+            <div class="check-item">
+                <input type="checkbox" id="check1-2">
+                <label for="check1-2"><strong>Global Cues:</strong> Assessed DXY & US Markets. Is the global environment providing a tailwind or headwind?</label>
+            </div>
+            <div class="check-item">
+                <input type="checkbox" id="check1-3">
+                <label for="check1-3"><strong>Volatility Check:</strong> Checked India VIX. Is volatility high (good for selling premium) or low (bad)?</label>
+            </div>
+        </div>
+
+        <!-- Phase 2: Structural Analysis -->
+        <div class="mt-8">
+            <h2 class="phase-header">Phase 2: Structural Analysis (The Map)</h2>
+            <div class="check-item">
+                <input type="checkbox" id="check2-1">
+                <label for="check2-1"><strong>HTF Trend Identified:</strong> Marked Daily/1hr trend. Is my trade pro-trend or counter-trend?</label>
+            </div>
+            <div class="check-item">
+                <input type="checkbox" id="check2-2">
+                <label for="check2-2"><strong>Key Zones Marked:</strong> Identified the most significant, unmitigated Supply & Demand zones.</label>
+            </div>
+            <div class="check-item">
+                <input type="checkbox" id="check2-3">
+                <label for="check2-3"><strong>Liquidity Pools Identified:</strong> Marked key swing highs ($BSL) and lows ($SSL) as potential targets.</label>
+            </div>
+        </div>
+
+        <!-- Phase 3: Data Confirmation -->
+        <div class="mt-8">
+            <h2 class="phase-header">Phase 3: Data Confirmation (The Evidence)</h2>
+            <div class="check-item">
+                <input type="checkbox" id="check3-1">
+                <label for="check3-1"><strong>Option Chain OI Analyzed:</strong> Identified key Call/Put OI 'walls' that align with my S/D zones.</label>
+            </div>
+            <div class="check-item">
+                <input type="checkbox" id="check3-2">
+                <label for="check3-2"><strong>Change in OI Analyzed:</strong> Is today's OI change showing build-up or covering that supports my thesis?</label>
+            </div>
+        </div>
+
+        <!-- Phase 4: Thesis & Execution -->
+        <div class="mt-8">
+            <h2 class="phase-header">Phase 4: Thesis & Execution</h2>
+            <div class="check-item">
+                <input type="checkbox" id="check4-1">
+                <label for="check4-1"><strong>Thesis Formulated:</strong> Written a single, clear sentence stating the reason for the trade.</label>
+            </div>
+            <div class="check-item">
+                <input type="checkbox" id="check4-2">
+                <label for="check4-2"><strong>Strategy Selected:</strong> Chose the optimal strategy (e.g., Bear Call Spread, Bull Put Spread).</label>
+            </div>
+            <div class="check-item">
+                <input type="checkbox" id="check4-3">
+                <label for="check4-3"><strong>Risk Defined:</strong> Entry, Stop Loss, and Profit Target(s) are clearly defined on the chart.</label>
+            </div>
+            <div class="check-item">
+                <input type="checkbox" id="check4-4">
+                <label for="check4-4"><strong>Position Size Calculated:</strong> Performed the risk calculation to get the exact number of lots to trade.</label>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+
+            checkboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    const item = this.parentElement;
+                    if (this.checked) {
+                        item.classList.add('checked');
+                    } else {
+                        item.classList.remove('checked');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
